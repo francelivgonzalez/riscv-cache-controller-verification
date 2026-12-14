@@ -1,10 +1,8 @@
 # RISC-V Cache Controller Verification
-> Write-back RISC-V data cache controller and SystemVerilog verification testbench with SVA assertions, stall modeling, and Digilent Cora Z7 FPGA bring-up
-
-Built near silicon, literally and geographically hehehe. I’m planning to work on this project while I’m in Fremont, CA, teaching myself SystemVerilog and testing my design on a Digilent Cora Z7-07S.
+> RISC-V write-back data cache controller with SystemVerilog RTL verification and a retrieval-augmented AI agent for automated simulation failure analysis and fault diagnosis.
 
 **Status:** Planned
-**Projected timeline:** January 2027 through early May 2027
+**Projected timeline:** December 2026 through early May 2027
 **Hardware target:** Digilent Cora Z7-07S
 **Tools:** SystemVerilog, SystemVerilog Assertions, and AMD Vivado / Vitis
 
